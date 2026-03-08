@@ -1,0 +1,10 @@
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\bin\Debug\tpmod3_00091.exe.config
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\bin\Debug\tpmod3_00091.exe
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\bin\Debug\tpmod3_00091.pdb
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.Form1.resources
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.Properties.Resources.resources
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.exe
+C:\Users\USER\source\repos\tpmod3_00091\tpmod3_00091\obj\Debug\tpmod3_00091.pdb
